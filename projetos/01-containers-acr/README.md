@@ -31,7 +31,7 @@ container. É território adjacente à sua força de infra.
 2. Criar um ACR; fazer push da imagem com tag versionada.
 3. Refazer o build com **ACR Tasks** (build na nuvem).
 4. Deploy do container no App Service.
-5. Injetar configuração via app settings + secrets (do Key Vault, ligando ao lab 08).
+5. Injetar configuração via app settings + secrets (do Key Vault, ligando ao lab 03).
 
 > Passo-a-passo detalhado: gerado quando você iniciar este lab (peça ao Claude).
 

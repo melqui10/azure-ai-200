@@ -15,20 +15,19 @@ Certificação alvo: **AI-200 — Developing AI Cloud Solutions on Azure**
 AI-200/
 ├── COMECE-AQUI.md          ← você está aqui (como estudar)
 ├── ai-200-plano.html       ← o plano: mercado, 4 domínios, cronograma de 12 semanas
-├── projetos/
-│   ├── README.md           ← índice mestre (o mapa detalhado dos projetos)
-│   ├── 00-fundamentos/            ← Python p/ Azure SDKs + auth keyless
-│   ├── 01-containers-acr/         ← Docker, ACR, ACR Tasks, App Service
-│   ├── 02-orquestracao-containers/← Container Apps, KEDA, AKS, troubleshooting
-│   ├── 03-cosmos-vector/          ← Cosmos DB for NoSQL, vector search, change feed
-│   ├── 04-postgresql-rag/         ← PostgreSQL, pgvector, RAG patterns
-│   ├── 05-redis-cache/            ← Azure Managed Redis, caching, vector indexing
-│   ├── 06-functions-serverless/   ← Azure Functions, triggers/bindings, serverless API
-│   ├── 07-mensageria-eventos/     ← Service Bus, Event Grid, dead-letter
-│   ├── 08-seguranca/              ← Key Vault, App Configuration
-│   ├── 09-observabilidade/        ← OpenTelemetry, KQL, Azure Monitor
-│   └── 10-capstone/              ← une tudo (back-end de IA end-to-end)
-└── docs/superpowers/       ← spec e plano de implementação desta estrutura
+└── projetos/
+    ├── README.md           ← índice mestre (o mapa detalhado dos projetos)
+    ├── 00-fundamentos/            ← Python p/ Azure SDKs + auth keyless
+    ├── 01-containers-acr/         ← Docker, ACR, ACR Tasks, App Service
+    ├── 02-orquestracao-containers/← Container Apps, KEDA, AKS, troubleshooting
+    ├── 03-seguranca/              ← Key Vault, App Configuration
+    ├── 04-observabilidade/        ← OpenTelemetry, KQL, Azure Monitor
+    ├── 05-functions-serverless/   ← Azure Functions, triggers/bindings, serverless API
+    ├── 06-mensageria-eventos/     ← Service Bus, Event Grid, dead-letter
+    ├── 07-cosmos-vector/          ← Cosmos DB for NoSQL, vector search, change feed
+    ├── 08-postgresql-rag/         ← PostgreSQL, pgvector, RAG patterns
+    ├── 09-redis-cache/            ← Azure Managed Redis, caching, vector indexing
+    └── 10-capstone/              ← une tudo (back-end de IA end-to-end)
 ```
 
 Cada pasta de projeto é um **pacote de estudo autoguiado** com 4 arquivos:
@@ -44,12 +43,12 @@ Cada pasta de projeto é um **pacote de estudo autoguiado** com 4 arquivos:
 
 ## 🧭 Por onde começo
 
-Siga a **ordem de execução** (que segue o cronograma, **não** a numeração):
+A pasta já está numerada na **ordem de execução** (segue o cronograma do plano):
 
 ```
 00-fundamentos → 01-containers-acr → 02-orquestracao-containers
-→ 08-seguranca → 09-observabilidade → 06-functions-serverless → 07-mensageria-eventos
-→ 03-cosmos-vector → 04-postgresql-rag → 05-redis-cache → 10-capstone
+→ 03-seguranca → 04-observabilidade → 05-functions-serverless → 06-mensageria-eventos
+→ 07-cosmos-vector → 08-postgresql-rag → 09-redis-cache → 10-capstone
 ```
 
 Sempre comece pela **`00-fundamentos`** — ela monta o ambiente que todos os outros reusam.
@@ -100,7 +99,7 @@ Se ele começar a fazer tudo por você, diga: *"deixa eu escrever, só me revise
   recursos ao fim da sessão para não acumular custo.
 - **Commit por etapa.** O repositório git já está pronto; vá commitando seu progresso.
   Vira histórico de portfólio.
-- **Um lab alimenta o outro.** O `00` monta o ambiente; `08`/`09` (segurança e
+- **Um lab alimenta o outro.** O `00` monta o ambiente; `03`/`04` (segurança e
   observabilidade) atravessam todos os demais; o `10-capstone` reúne containers + vector
   search + messaging + segurança + observabilidade. Por isso a ordem importa.
 

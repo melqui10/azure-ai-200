@@ -9,9 +9,9 @@
 
 ## Por domínio (atalhos)
 - D1 Containers — `../01-containers-acr/RECURSOS.md`, `../02-orquestracao-containers/RECURSOS.md`
-- D2 Data + vector — `../03-cosmos-vector/RECURSOS.md`, `../04-postgresql-rag/RECURSOS.md`, `../05-redis-cache/RECURSOS.md`
-- D3 Connect/consume — `../06-functions-serverless/RECURSOS.md`, `../07-mensageria-eventos/RECURSOS.md`
-- D4 Secure/monitor — `../08-seguranca/RECURSOS.md`, `../09-observabilidade/RECURSOS.md`
+- D2 Data + vector — `../07-cosmos-vector/RECURSOS.md`, `../08-postgresql-rag/RECURSOS.md`, `../09-redis-cache/RECURSOS.md`
+- D3 Connect/consume — `../05-functions-serverless/RECURSOS.md`, `../06-mensageria-eventos/RECURSOS.md`
+- D4 Secure/monitor — `../03-seguranca/RECURSOS.md`, `../04-observabilidade/RECURSOS.md`
 
 ## Preparação para o exame
 - Exam sandbox (formato das questões): https://aka.ms/examdemo

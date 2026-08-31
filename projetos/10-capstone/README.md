@@ -26,10 +26,10 @@ isolado — e é exatamente o que distingue um candidato aprovado de um profissi
 
 ## Roteiro (alto nível)
 1. Desenhar a arquitetura ponta a ponta e o fluxo de dados (diagrama primeiro).
-2. Montar a serverless API conteinerizada (labs 01/02/06).
-3. Plugar o retrieval com vector search + cache (labs 03/04/05).
-4. Adicionar o pipeline assíncrono de ingestão (lab 07).
-5. Fechar segurança (lab 08) e observabilidade (lab 09) atravessando tudo.
+2. Montar a serverless API conteinerizada (labs 01/02/05).
+3. Plugar o retrieval com vector search + cache (labs 07/08/09).
+4. Adicionar o pipeline assíncrono de ingestão (lab 06).
+5. Fechar segurança (lab 03) e observabilidade (lab 04) atravessando tudo.
 6. Rodar end-to-end, medir e documentar.
 
 > Passo-a-passo detalhado: gerado quando você iniciar este lab (peça ao Claude).

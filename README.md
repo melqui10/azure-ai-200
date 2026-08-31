@@ -56,7 +56,6 @@ O passo crítico é **abrir o Claude dentro da pasta do projeto**: lá ele lê o
 | [`COMECE-AQUI.md`](COMECE-AQUI.md) | **Porta de entrada** — como estudar, a ordem dos projetos, o "modo professor" |
 | `ai-200-plano.html` | O plano: mercado, 4 domínios e cronograma de 12 semanas (com painel de progresso no navegador) |
 | `projetos/` | Os **11 pacotes de estudo** autoguiados (veja abaixo) |
-| `docs/superpowers/` | Spec e plano de como esta estrutura foi construída (meta-doc) |
 
 Cada pasta em `projetos/` tem 4 arquivos: `README.md` (o que/por quê),
 `CLAUDE.md` (instruções do modo professor), `RECURSOS.md` (links oficiais) e
@@ -64,22 +63,22 @@ Cada pasta em `projetos/` tem 4 arquivos: `README.md` (o que/por quê),
 
 ### Os projetos
 
+A numeração já segue a **ordem de execução recomendada** (veja o porquê em
+[`COMECE-AQUI.md`](COMECE-AQUI.md) / [`projetos/README.md`](projetos/README.md)).
+
 | Projeto | Foco |
 |---|---|
 | `00-fundamentos` | Python p/ Azure SDKs + auth keyless |
 | `01-containers-acr` | Docker, ACR, ACR Tasks, App Service |
 | `02-orquestracao-containers` | Container Apps, KEDA, AKS, troubleshooting |
-| `03-cosmos-vector` | Cosmos DB for NoSQL, vector search, change feed |
-| `04-postgresql-rag` | PostgreSQL, pgvector, RAG patterns |
-| `05-redis-cache` | Azure Managed Redis, caching, vector indexing |
-| `06-functions-serverless` | Azure Functions, triggers/bindings, serverless API |
-| `07-mensageria-eventos` | Service Bus, Event Grid, dead-letter |
-| `08-seguranca` | Key Vault, App Configuration |
-| `09-observabilidade` | OpenTelemetry, KQL, Azure Monitor |
+| `03-seguranca` | Key Vault, App Configuration |
+| `04-observabilidade` | OpenTelemetry, KQL, Azure Monitor |
+| `05-functions-serverless` | Azure Functions, triggers/bindings, serverless API |
+| `06-mensageria-eventos` | Service Bus, Event Grid, dead-letter |
+| `07-cosmos-vector` | Cosmos DB for NoSQL, vector search, change feed |
+| `08-postgresql-rag` | PostgreSQL, pgvector, RAG patterns |
+| `09-redis-cache` | Azure Managed Redis, caching, vector indexing |
 | `10-capstone` | Capstone — back-end de IA end-to-end |
-
-> A **ordem de execução recomendada não é a numérica** — siga a sugestão em
-> [`COMECE-AQUI.md`](COMECE-AQUI.md) / [`projetos/README.md`](projetos/README.md).
 
 ---
 
